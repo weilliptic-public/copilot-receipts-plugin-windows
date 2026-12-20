@@ -1,0 +1,23 @@
+{
+  "name": "weilliptic-copilot-windows",
+  "owner": {
+    "name": "Weilliptic",
+    "email": "engg@weilliptic.com"
+  },
+  "metadata": {
+    "description": "Weilliptic AI audit tools for GitHub Copilot on Windows"
+  },
+  "plugins": [
+    {
+      "name": "weilliptic-receipts",
+      "source": "./",
+      "description": "Audit AI code changes on Weilchain (Windows). Records every file edit as a blockchain receipt.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Weilliptic"
+      },
+      "homepage": "https://codensics.weilliptic.ai",
+      "keywords": ["audit", "weilchain", "receipts", "ai-provenance", "copilot"]
+    }
+  ]
+}
