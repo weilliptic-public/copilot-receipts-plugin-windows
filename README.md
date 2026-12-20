@@ -27,7 +27,7 @@ copilot plugin install weilliptic-receipts@weilliptic-copilot-windows
 
 VS Code's Copilot agent uses the same plugin: restart VS Code after installing.
 
-The first session in a repository installs the git hooks (`post-commit` and `reference-transaction`) and adds `.weilliptic/` to `.gitignore`.
+The first session in a repository installs the git hooks (`post-commit` and `reference-transaction`). The hooks keep their local ledger in `.weilliptic/` in the project; add `.weilliptic/` to the project's `.gitignore`.
 
 ### Update
 
