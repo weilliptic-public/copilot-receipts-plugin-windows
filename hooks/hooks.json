@@ -1,0 +1,72 @@
+{
+    "hooks": {
+        "SessionStart": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "& \"$env:COPILOT_PLUGIN_ROOT\\bin\\copilot-session-start-hook.exe\" $env:WEILLIPTIC_ACCOUNT_FILE \"$env:COPILOT_PLUGIN_ROOT\\bin\\git-commit-hook.exe\" 2>> \"$env:TEMP\\copilot-hooks.log\"",
+                        "timeoutSec": 30
+                    }
+                ]
+            }
+        ],
+        "UserPromptSubmit": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "& \"$env:COPILOT_PLUGIN_ROOT\\bin\\copilot-user-prompt-submit-hook.exe\" 2>> \"$env:TEMP\\copilot-hooks.log\"",
+                        "timeoutSec": 30
+                    }
+                ]
+            }
+        ],
+        "PreToolUse": [
+            {
+                "matcher": "Bash|Edit|Write|Create",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "& \"$env:COPILOT_PLUGIN_ROOT\\bin\\copilot-pretooluse-hook.exe\" $env:WEILLIPTIC_ACCOUNT_FILE 2>> \"$env:TEMP\\copilot-hooks.log\"",
+                        "timeoutSec": 30
+                    }
+                ]
+            }
+        ],
+        "PostToolUse": [
+            {
+                "matcher": "Bash|Edit|Write|Create",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "& \"$env:COPILOT_PLUGIN_ROOT\\bin\\copilot-audit-hook.exe\" $env:WEILLIPTIC_ACCOUNT_FILE 2>> \"$env:TEMP\\copilot-hooks.log\"",
+                        "timeoutSec": 120
+                    }
+                ]
+            }
+        ],
+        "Stop": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "& \"$env:COPILOT_PLUGIN_ROOT\\bin\\copilot-stop-hook.exe\" $env:WEILLIPTIC_ACCOUNT_FILE 2>> \"$env:TEMP\\copilot-hooks.log\"",
+                        "timeoutSec": 120
+                    }
+                ]
+            }
+        ],
+        "SessionEnd": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "& \"$env:COPILOT_PLUGIN_ROOT\\bin\\copilot-session-end-hook.exe\" $env:WEILLIPTIC_ACCOUNT_FILE",
+                        "timeoutSec": 30
+                    }
+                ]
+            }
+        ]
+    }
+}
