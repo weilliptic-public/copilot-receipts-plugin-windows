@@ -1,6 +1,6 @@
 {
-    "name": "weilliptic-receipts",
-    "version": "0.1.0",
+    "name": "weilliptic-receipts-windows",
+    "version": "0.1.1",
     "description": "Audit AI code changes made with GitHub Copilot on Weilchain (Windows). Records every file edit as a blockchain receipt",
     "author": {
         "name": "Weilliptic"

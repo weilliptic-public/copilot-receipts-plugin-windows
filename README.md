@@ -20,10 +20,21 @@ The plugin finds the wallet in your **Downloads** folder (`C:\Users\<you>\Downlo
 
 ### Install
 
+The plugin is listed in the Weilliptic Copilot marketplace, next to the macOS plugin; install the Windows one:
+
 ```powershell
-copilot plugin marketplace add weilliptic-public/copilot-receipts-plugin-windows
-copilot plugin install weilliptic-receipts@weilliptic-copilot-windows
+copilot plugin marketplace add weilliptic-public/copilot-receipts-plugin
+copilot plugin install weilliptic-receipts-windows@weilliptic-copilot
 ```
+
+**Installed 0.1.0 from this repo's own marketplace (`weilliptic-copilot-windows`)?** Move to the Weilliptic marketplace once:
+
+```powershell
+copilot plugin uninstall weilliptic-receipts@weilliptic-copilot-windows
+copilot plugin marketplace remove weilliptic-copilot-windows
+```
+
+then install as above.
 
 VS Code's Copilot agent uses the same plugin: restart VS Code after installing.
 
@@ -34,14 +45,14 @@ The first session in a repository installs the git hooks (`post-commit` and `ref
 Close Copilot and VS Code first (Windows can't replace a running `.exe`), then:
 
 ```powershell
-copilot plugin marketplace update weilliptic-copilot-windows
-copilot plugin update weilliptic-receipts@weilliptic-copilot-windows
+copilot plugin marketplace update weilliptic-copilot
+copilot plugin update weilliptic-receipts-windows@weilliptic-copilot
 ```
 
 ### Remove
 
 ```powershell
-copilot plugin uninstall weilliptic-receipts@weilliptic-copilot-windows
+copilot plugin uninstall weilliptic-receipts-windows@weilliptic-copilot
 ```
 
 ## What it does
